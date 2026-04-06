@@ -2,117 +2,183 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compos-t-lab</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="CSS/estilo.css">
-    <title>Autobiografía</title>
 </head>
+
 <body>
-    <header>
-        <h1>Compos-t-lab</h1>
-        </nav>
-    </header>
-    <main>
-    <section>
-        <article id="info">
-            <h2 class="texto-negrita">información general</h2>
-            <h3>Edad: 20 años</h3>
-            <h3>Lugar de recidencia: León Gto.</h3>
-            <h3>Universidad: Universidad Tecnologíca de León</h3>
-        </article>
 
-        <article class="texto-grande">
-            <h2 class="texto-italic"> Introduccion</h2>
-            <p class="texto-centro">Le pido por favor que vea toda la página. Sé que no es toda mi
-                historia ni me podrá conocer con algo tan simple como una autobiografía.
-                Después de todo, esto solo es un texto, uno que crecerá y cambiará con
-                el tiempo y también uno con el que no me puedo expresar, pero al menos
-                tendrá una idea de lo que quiero lograr. Me gusta el arte y la animación,
-                la poesía y el autoconocimiento, y aunque cueste y no sea capaz aún,
-                algún día podré crear algo que pueda transmitir mis sentimientos
-                sin necesidad de contar mi historia, porque eso es algo que solo es para mí
-                y es algo que solo yo quiero saber: mis dificultades, luchas internas.
-                Pero me gustaría poder crear algo con lo que una persona lo vea y escuche
-                y pueda sentir lo que quiero transmitir, y algún día lo lograré.
-                Así que, si es mucho texto, le pido perdón.
-            </p>
-            <br>
-        <p class="texto-color">
-                Aunque no tengo muchos recuerdos de mi niñez, recuerdos
-                como me gustaría, puedo afirmar que, pese a que no todos
-                fueron gratificantes ni positivos, gracias a estos
-                primeros años desarrollé un deseo que hasta el día de hoy
-                me gustaría cumplir. Quiero empezar por mi familia:
-                mi madre se llama "Ma. Guadalupe Zúñiga Murillo", y mi
-                padre "Sergio Enrique Bermúdez Olvera", además de mis 3 hermanas
-                llamadas "Priscila María Guadalupe Bermúdez Zúñiga", siendo la
-                mayor de todos "Jessica Abigail Bermúdez Zúñiga", es mi
-                segunda hermana mayor seguida de "Andrea Margarita Bermúdez Zúñiga",
-                y por último yo, Luis Enrique. Debo decir que trataré de colocar
-                algunas imágenes, pero debido a que no me gusta mucho que me
-                fotografíen desde pequeño, no tengo muchas fotos sobre mí.
-            </p>
-            <img  src="img/imagen1.avif"  alt="Descripción de la imagen" width="400" height="300">
-            <img  src="img/imagen2.jpeg"  alt="Descripción de la imagen" width="400" height="300">
-        </article>
-        <article>
-            <h2> Niñez</h2>
-            <p>Recuerdo que una vez que los reyes magos me trajeron una bicicleta
-                con rueditas y mis padres me sacaron al parque a dar una vuelta,
-                literalmente porque rompí las llantitas y me caí, tengo recuerdos gratos,
-                pero también se me enseñó a aparentar que siempre estaba bien y no demostrar
-                mis sentimientos realmente, lo cual con el tiempo ocasionó problemas emocionales.
-                Mi niñez se caracterizó por buenos momentos y malos también, pero recuerdo
-                que realmente me apasionaba la veterinaria y los animales, leí cada enciclopedia
-                de mi casa sobre zoología y un libro de medicina veterinaria, podía identificar
-                cualquier raza de perro con solo verlos, identificár animales salvajes y, entre
-                más veía en la televisión sobre animales, realmente lo amaba, en especial los
-                documentales, aunque no pude ser veterinario hasta el día de hoy, recuerdo
-                e identifico algunas razas de perros y puedo identificar animales salvajes.
-                hay mas en los otros vinculos solo debe seleccionar secundaria o bachiller
-                para leer mas 
-            </p>
-        </article>
-        <article>
-            <table class="promedios">
-                <thead>
-                    <tr>
-                        <th>Etapa</th>
-                        <th>Promedio</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>Primaria</td>
-                        <td>7.8</td>
-                    </tr>
-                    <tr>
-                        <td>Secundaria</td>
-                        <td>8.2</td>
-                    </tr>
-                    <tr>
-                        <td>Bachiller</td>
-                        <td>8.9</td>
-                    </tr>
-                    <tr>
-                        <td>Universidad (actual)</td>
-                        <td>8.0</td>
-                    </tr>
-                </tbody>
-            </table>
-            <img class="sec" src="img/graf.png"  alt="Descripción de la imagen" width="400" height="300">
-        </article>
+<nav class="navbar navbar-expand-lg navbar-dark bg-verde fixed-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold">Compos-t-lab</a>
+    </div>
+</nav>
 
-    </section>
+<header class="hero text-center text-white d-flex align-items-center">
+    <div class="container">
+        <h1 class="display-4">Compos-T-Lab</h1>
+    </div>
+</header>
+
+<main class="container my-5 pt-5">
+
+<!-- INTRODUCCIÓN -->
+<section class="mb-5">
+<div class="card shadow"><div class="card-body">
+
+<h2>Introducción</h2>
+
+<p>
+El proyecto Compos-T-Lab surge como una respuesta tecnológica a la crisis de gestión de residuos. Utiliza la Realidad Virtual (RV) para transformar la percepción de los materiales orgánicos, dejando de verlos como "basura" para entenderlos como recursos con alto valor económico y nutricional para el suelo. El enfoque principal es el lombricompostaje, un proceso biológico que convierte desechos en abono de alta calidad.
+</p>
+
+<h4>Planteamiento del Problema</h4>
+
+<p>
+En México y América Latina, la falta de cultura y sistemas de separación de residuos provoca que toneladas de materia orgánica terminen en rellenos sanitarios, generando gases de efecto invernadero y lixiviados contaminantes. Existe una desconexión entre la población urbana y los procesos de reciclaje biológico, lo que impide el aprovechamiento de recursos que podrían fortalecer la agricultura local.
+</p>
+
+</div></div>
+</section>
+
+<!-- JUSTIFICACIÓN -->
+<section class="mb-5">
+<div class="card shadow"><div class="card-body">
+
+<h2>Justificación y Objetivos</h2>
+
+<h4>Justificación</h4>
+<p>
+La implementación de un simulador digital permite democratizar el conocimiento sobre la lombricultura. Al ser un entorno controlado, los usuarios pueden experimentar con variables como humedad y temperatura sin el riesgo de perder una población real de lombrices por errores de principiante. Esto reduce el impacto ambiental al fomentar prácticas de economía circular desde el hogar o instituciones educativas.
+</p>
+
+<h4>Objetivo General</h4>
+<p>
+Desarrollar un simulador interactivo de RV para la enseñanza del lombricompostaje, promoviendo la recuperación de residuos orgánicos y la generación de fertilizantes naturales mediante una interfaz intuitiva y educativa.
+</p>
+
+<h4>Objetivos Específicos</h4>
+<ul>
+<li>Diseñar un entorno virtual que simule fielmente el ciclo de vida y trabajo de las lombrices.</li>
+<li>Evaluar el nivel de aprendizaje de los usuarios tras interactuar con el simulador.</li>
+<li>Fomentar la adopción de prácticas de economía circular a través de la gamificación.</li>
+</ul>
+
+</div></div>
+</section>
+
+<!-- MARCO TEÓRICO -->
+<section class="mb-5">
+<div class="card shadow"><div class="card-body">
+
+<h2>Marco Teórico </h2>
+
+<h4>Realidad Virtual (RV) y Simulación Educativa</h4>
+<p>
+La RV no es solo un medio de entretenimiento; en el ámbito educativo, permite la inmersión total, lo que facilita el aprendizaje kinestésico (aprender haciendo). Según la teoría del aprendizaje situado, el conocimiento se adquiere mejor cuando se aplica en contextos que imitan la realidad. El simulador de Compos-T-Lab permite que el usuario visualice procesos microscópicos o lentos (como la descomposición) de manera acelerada y comprensible.
+</p>
+
+<h4>Lombricultura y el Ciclo del Humus</h4>
+<p>
+La lombricultura técnica utiliza especies específicas, como la Eisenia foetida (lombriz roja californiana), debido a su alta tasa de reproducción y capacidad de ingesta. El producto resultante, el humus de lombriz, es un biofertilizante rico en microbiota benéfica que regula el pH del suelo y aporta fitohormonas que el fertilizante químico no posee. El simulador explica este ciclo desde la degradación de la celulosa hasta la estabilización del abono.
+</p>
+
+<h4>Economía Circular y Gestión de Residuos</h4>
+<p>
+Este modelo rompe con el esquema lineal de "extraer-producir-desechar". En el lombricompostaje, el residuo se reincorpora al sistema productivo como nutriente. Compos-T-Lab educa sobre la clasificación de residuos:
+</p>
+
+<ul>
+<li><strong>Nitrogenados (Verdes):</strong> Restos de fruta, verdura y césped.</li>
+<li><strong>Carbonados (Cafés):</strong> Cartón, hojas secas y aserrín.</li>
+</ul>
+
+<p>
+El equilibrio entre estos dos es lo que el simulador enseña a controlar para evitar malos olores o la muerte de las lombrices.
+</p>
+
+</div></div>
+</section>
+
+<!-- METODOLOGÍA -->
+<section class="mb-5">
+<div class="card shadow"><div class="card-body">
+
+<h2>Metodología </h2>
+
+<h4>Fase de Diseño y Prototipado (Figma)</h4>
+
+<p>Se desarrolló una arquitectura centrada en el usuario con tres módulos:</p>
+
+<ul>
+<li><strong>Módulo de Gestión:</strong> Panel donde se monitorean pH, humedad y población.</li>
+<li><strong>Módulo de Acción:</strong> Uso de Realidad Aumentada para guiar el proceso.</li>
+<li><strong>Módulo de Inventario:</strong> Sistema de progresión con herramientas.</li>
+</ul>
+
+<h4>Desarrollo del Algoritmo de Simulación</h4>
+<p>
+Se implementó una lógica de variables interconectadas. Si el usuario añade demasiados residuos cítricos (pH ácido), la población de lombrices disminuye, obligando a corregir con material seco o cáscaras de huevo. Esta retroalimentación inmediata es la base pedagógica del proyecto.
+</p>
+
+</div></div>
+</section>
+
+<!-- RESULTADOS -->
+<section class="mb-5">
+<div class="card shadow"><div class="card-body">
+
+<h2>Resultados y Análisis de Campo</h2>
+
+<p>El estudio se realizó con 50 individuos con los siguientes hallazgos:</p>
+
+<ul>
+<li><strong>Perfil del Usuario:</strong> 85% generación joven.</li>
+<li><strong>Aceptación:</strong> Perspectiva de la lombriz (4.8/5).</li>
+<li><strong>Impacto:</strong> 92% aprendió correctamente.</li>
+<li><strong>Uso:</strong> 70% la usaría en casa.</li>
+</ul>
+
+</div></div>
+</section>
+
+<!-- CONCLUSIONES -->
+<section class="mb-5">
+<div class="card shadow"><div class="card-body">
+
+<h2>Conclusiones Generales</h2>
+
+<p>
+Compos-T-Lab demuestra ser una solución tecnológica viable y necesaria. La integración de la RV permite romper el estigma de que el compostaje es un proceso "sucio" o "difícil".
+</p>
+
+<p>
+La tecnología reduce la curva de aprendizaje y aumenta la adopción de prácticas sustentables en el mundo real.
+</p>
+
+</div></div>
+</section>
+
+<!-- GLOSARIO -->
+<section class="mb-5">
+<div class="card shadow"><div class="card-body">
+
+<h2>Glosario</h2>
+
+<p><strong>Lixiviado:</strong> Líquido que percola a través de la composta.</p>
+<p><strong>Sustrato:</strong> Medio donde viven las lombrices.</p>
+<p><strong>Gamificación:</strong> Uso de mecánicas de juego para aprendizaje.</p>
+
+</div></div>
+</section>
+
 </main>
-<footer>
-    <p>&copy;2025 web infor de TI | Contacto kikeberzu511@gmail.com</p>
-    <nav>
-        <a href="https://www.facebook.com/kike.bermudez.726221" target="_blank">
-            <i class="fab fa-facebook"></i>
-        </a>
 
-    </nav>
-
+<footer class="bg-cafe text-white text-center p-4">
+<p>&copy;2025 web infor de TI</p>
 </footer>
 
 </body>
